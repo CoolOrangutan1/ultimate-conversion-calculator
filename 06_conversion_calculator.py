@@ -7,7 +7,7 @@ def distance():
     }
 
     # Get amount and units (assume they are valid)
-    amount =float(input("how much? "))
+    amount = float(input("how much? "))
     from_unit = input("From Unit? ")
     to_unit = input("To Unit? ")
 
@@ -92,7 +92,6 @@ def volume():
     answer = standard / divide_by
 
     print(f"there is {answer} {to_unit} in {amount} {from_unit}\n")
-
 
 while True:
     units = input("\ntype 'help' to see instructions/help (obviously) or 'stop' to quit\nWhat are you converting? (distance, mass, time, volume): ")
