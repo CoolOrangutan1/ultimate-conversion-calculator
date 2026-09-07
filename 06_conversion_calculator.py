@@ -78,7 +78,6 @@ def time():
         "min": 60,
         "h": 1,
         "d": 1 / 24,
-        "month": 1 / 168,
         "y": 1 / (24 * 365 + 6 + 9 / 60) # it accounts for leap years ☺
     }
 
