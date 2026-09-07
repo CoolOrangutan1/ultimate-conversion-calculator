@@ -1,3 +1,30 @@
+def num_check(question):
+    error = "Please enter a number that is more than zero"
+
+    while True:
+
+        # Ask user for number / exit code
+        response = input(question).lower()
+        if response == "xxx":
+            return "xxx"
+
+        try:
+
+            # ask user to enter a number
+            response = float(response)
+
+            # checks number is more than 0
+            if response > 0:
+                return response
+
+            # outputs error if input is invalid
+            else:
+                print(error)
+                print()
+
+        except ValueError:
+            print(error)
+
 def distance():
     distance_dict = {
         "mm": 1000,
@@ -7,7 +34,7 @@ def distance():
     }
 
     # Get amount and units (assume they are valid)
-    amount = float(input("how much? "))
+    amount = float(num_check("how much? "))
     from_unit = input("From Unit? ")
     to_unit = input("To Unit? ")
 
@@ -30,7 +57,7 @@ def mass():
     }
 
     # Get amount and units (assume they are valid)
-    amount = float(input("how much? "))
+    amount = float(num_check("how much? "))
     from_unit = input("From Unit? ")
     to_unit = input("To Unit? ")
 
@@ -56,7 +83,7 @@ def time():
     }
 
     # Get amount and units (assume they are valid)
-    amount =float(input("how much? "))
+    amount = float(num_check("how much? "))
     from_unit = input("From Unit? ")
     to_unit = input("To Unit? ")
 
@@ -79,7 +106,7 @@ def volume():
     }
 
     # Get amount and units (assume they are valid)
-    amount =float(input("how much? "))
+    amount = float(num_check("how much? "))
     from_unit = input("From Unit? ")
     to_unit = input("To Unit? ")
 
@@ -114,3 +141,5 @@ while True:
         break
     else:
         print("\nEnter a valid unit type")
+
+# 𐑑𐑫𐑙 𐑑𐑫𐑙 𐑑𐑫𐑙 𐑕𐑩𐑣𐑫𐑮
